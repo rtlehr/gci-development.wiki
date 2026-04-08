@@ -1,4 +1,4 @@
-**Create a Controller **
+**Create a Controller**
 
 https://laravel.com/docs/13.x/controllers
 
