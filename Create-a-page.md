@@ -42,7 +42,7 @@ require __DIR__.'/NAMEOFROUTEFILE.php';
 
 ```
 
-## Sample Route code
+### Sample Route code
 
 ```
 
