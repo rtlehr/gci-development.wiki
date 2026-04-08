@@ -8,7 +8,7 @@ app.css
 
 **Add Sidebar menu items**
 
-AppHeader.vue
+AppSidebar.vue
 
 ```
 const mainNavItems: NavItem[] = [
