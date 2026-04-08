@@ -19,3 +19,15 @@ const mainNavItems: NavItem[] = [
     },
 ];
 ```
+
+**Add Icon to menu item**
+
+AppSidebar.vue
+
+https://lucide.dev/icons/
+
+```
+
+import { BookOpen, FolderGit2, LayoutGrid } from 'lucide-vue-next';
+
+```
