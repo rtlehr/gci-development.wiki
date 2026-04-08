@@ -32,5 +32,15 @@ class CONTROLERNAMEContorller extends Controller
 
 **Create the Route**
 
+I've created individual files for each sections route. Be sure to include the code below in the routes/web.php page
+
+```
+
+require __DIR__.'/NAMEOFROUTEFILE.php';
+
+```
+
 https://laravel.com/docs/13.x/routing
+
+
 
