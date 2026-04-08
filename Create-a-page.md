@@ -1,7 +1,8 @@
-Create a Controller 
+**Create a Controller **
 
-```
+https://laravel.com/docs/13.x/controllers
 
-php artisan make:controller PAGENAMEController 
+**Create the Route**
 
-```
+https://laravel.com/docs/13.x/routing
+
