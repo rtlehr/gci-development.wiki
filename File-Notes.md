@@ -1,3 +1,3 @@
-**Change Site Title **
+**Change Site Title**
 
 AppLogo.vue
