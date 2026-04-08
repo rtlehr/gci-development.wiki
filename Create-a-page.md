@@ -1,8 +1,8 @@
-**Create a Controller**
+## Create a Controller
 
 https://laravel.com/docs/13.x/controllers
 
-Create Controller
+### Create Controller
 
 ```
 
@@ -10,7 +10,7 @@ php artisan make:controller CONTROLERNAMEContorller
 
 ```
 
-Base Code
+### Base Code
 
 ```
 
@@ -30,9 +30,9 @@ class CONTROLERNAMEContorller extends Controller
 
 ```
 
-**Create the Route**
+## Create the Route
 
-I've created individual files for each sections route. Be sure to include the code below in the routes/web.php page
+I've created individual files for each sections route. Be sure to include the code below in the **routes/web.php** page
 
 ```
 
