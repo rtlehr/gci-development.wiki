@@ -1,5 +1,3 @@
-# Laravel + Vue Manual Server Deployment Without CLI Access
-
 This guide explains how to deploy a Laravel + Vue app to a web server where you cannot run:
 
 - npm
