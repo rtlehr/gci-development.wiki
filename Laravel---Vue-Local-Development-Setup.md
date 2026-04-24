@@ -1,5 +1,3 @@
-# 01 — Laravel + Vue Local Development Setup
-
 This guide explains how to set up a Laravel + Vue development environment on Windows 11.
 
 Use this for normal day-to-day development before preparing a production build.
