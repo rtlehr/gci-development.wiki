@@ -1,5 +1,3 @@
-# 02 — Laravel + Vue XAMPP Production-Build Testing
-
 This guide explains how to test a built Laravel + Vue app locally using XAMPP and an Apache Virtual Host.
 
 Use this when you want to simulate how the app will behave after deployment.
