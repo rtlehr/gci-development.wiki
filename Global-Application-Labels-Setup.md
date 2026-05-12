@@ -355,3 +355,11 @@ controlled entirely from:
 ```text
 config/app_labels.php
 ```
+
+```php
+return [
+
+    'person_code' => 'AIN Number',
+
+]
+```
